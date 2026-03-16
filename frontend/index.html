@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <h2>Регистрация автомобиля</h2>
+
+    <form id="carForm">
+        <div class="field">
+            <label>Марка:</label>
+            <input type="text" id="make" name="make" required placeholder="Например: Toyota">
+        </div>
+        <div class="field">
+            <label>Модель:</label>
+            <input type="text" id="model" name="model" required placeholder="Например: Camry">
+        </div>
+        <div class="field">
+            <label>Год выпуска:</label>
+            <input type="number" id="year" name="year" required min="1886" value="2023">
+        </div>
+        <div class="field">
+            <label>Предыдущие владельцы (через запятую):</label>
+            <input type="text" id="owners" name="owners" placeholder="Иванов, Петров, Сидоров">
+        </div>
+        <button type="submit">Зарегистрировать</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
